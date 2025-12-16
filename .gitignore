@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Logs
+*.log
+
+# Docker-related files
+.dockerignore
+!Dockerfile
+
+# Editor/IDE-specific files
+.vscode/
+
+# Test artifacts
+.pytest_cache/
+.coverage
